@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubik's Cube Competition</title>
+    <link rel="stylesheet" href="styles.css" >
+</head>
+<body>
+    <h1>Monsoon CubeComp 2026</h1>
+    <div class="container">    
+        <div class="card">
+            <div class="form-grid">
+                <div>
+                    <label>Participant Name</label>
+                    <input id="name" type="text">
+                </div>
+                <div>
+                    <label>Event</label>
+                    <select id="event">
+                        <option>3x3 Cube</option>
+                        <option>2x2 Cube</option>            
+                        <option>Pyraminx</option>
+                        <option>Skewb</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Age</label>
+                    <input id="Age" placeholder="Age">
+                </div>
+                <div>
+                    <label>Average</label>
+                    <input id="average" readonly placeholder="Calculated Automatically">
+                    <label>Avg</label>
+                    <input id="Avg" readonly placeholder="Average" />
+                </div>
+            </div>
+            <div class="solve-grid">
+                <div>
+                    <label>Solve 1</label>
+                    <input class="solve" type="text" maxlength="6">
+                </div>
+                <div>
+                    <label>Solve 2</label>
+                    <input class="solve" type="text" maxlength="6">
+                </div>
+                <div>
+                    <label>Solve 3</label>
+                    <input class="solve" type="text" maxlength="6">
+                </div>
+                <div>
+                    <label>Solve 4</label>
+                    <input class="solve" type="text" maxlength="6">
+                </div>
+                <div>
+                    <label>Solve 5</label>
+                    <input class="solve" type="text" maxlength="6">
+                </div>
+            </div>
+            <button id="submitBtn">
+                Submit Result
+            </button>
+        </div>
+        <div class="card">
+            <h2 style="margin-bottom:20px;">Current Rankings</h2>
+            <table>
+                <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Name</th>
+                    <th>Event</th>
+                    <th>Average</th>
+                    <th>Age</th>
+                    <th>Age Group</th>
+                    <th>Solves</th>
+                </tr>
+                </thead>
+                <tbody id="rankingBody"></tbody>
+            </table>
+            <button id="exportBtn">Export JSON Data</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
